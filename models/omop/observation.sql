@@ -18,6 +18,6 @@ SELECT
     , {{ dbt.cast("NULL", api.Column.translate_type("string")) }} AS unit_source_value
     , qualifier_source_value
     , value_source_value
-    , {{ dbt.cast("NULL", api.Column.translate_type("integer")) }} AS observation_event_id
-    , {{ dbt.cast("NULL", api.Column.translate_type("integer")) }} AS obs_event_field_concept_id
+    , observation_event_id
+    , obs_event_field_concept_id
 FROM {{ ref('int__observation') }}

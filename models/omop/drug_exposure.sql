@@ -23,5 +23,5 @@ SELECT
     , drug_source_value
     , {{ dbt.cast("NULL", api.Column.translate_type("string")) }} AS drug_source_concept_id
     , route_source_value
-    , {{ dbt.cast("NULL", api.Column.translate_type("string")) }} AS dose_unit_source_value
+    , dose_unit_source_value
 FROM {{ ref('int__drug_exposure') }}
