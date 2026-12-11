@@ -40,6 +40,18 @@ WITH cte_ti_ts AS (
         , {{ dbt.cast("NULL", api.Column.translate_type("date")) }} AS metadata_date
         , {{ dbt.cast("NULL", api.Column.translate_type("timestamp")) }} AS metadata_datetime
     FROM {{ ref('stg_sdtm__tv') }}
+
+    UNION ALL
+
+    SELECT
+        'ETL' AS source_table
+        , 0 AS metadata_concept_id
+        , 0 AS metadata_type_concept_id
+        , 'Study day 1 reference date' AS {{ adapter.quote("name") }}
+        , '{{ var("study_reference_date") }}' AS value_as_string
+        , {{ dbt.cast("NULL", api.Column.translate_type("integer")) }} AS value_as_concept_id
+        , {{ dbt.cast("'" ~ var("study_reference_date") ~ "'", api.Column.translate_type("date")) }} AS metadata_date
+        , {{ dbt.cast("NULL", api.Column.translate_type("timestamp")) }} AS metadata_datetime
 )
 
 SELECT

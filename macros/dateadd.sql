@@ -2,11 +2,11 @@
     {% if target.type == 'duckdb' %}
         -- Custom logic for DuckDB
         {% if datepart == 'day' %}
-            date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) day)
+            CAST(date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) day) AS DATE)
         {% elif datepart == 'month' %}
-            date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) month)
+            CAST(date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) month) AS DATE)
         {% elif datepart == 'year' %}
-            date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) year)
+            CAST(date_add(DATE {{ from_date_or_timestamp }}, interval ({{ interval }}) year) AS DATE)
         {% else %}
             {{ exceptions.raise_compiler_error("Unsupported datepart or from date for DuckDB") }}
         {% endif %}

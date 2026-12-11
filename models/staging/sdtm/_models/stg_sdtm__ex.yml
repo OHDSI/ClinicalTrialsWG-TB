@@ -1,0 +1,100 @@
+models:
+  - name: stg_sdtm__ex
+    description: "EX"
+    columns:
+    - name: id
+      description: "Unique identifier for the record"
+    - name: studyid
+      description: "Study Identifier"
+    - name: domain
+      description: "Domain Abbreviation"
+    - name: usubjid
+      description: "Unique Subject Identifier"
+    - name: exseq
+      description: "Sequence Number"
+    - name: exspid
+      description: "Sponsor-Defined Identifier"
+    - name: exlnkid
+      description: "Link ID"
+    - name: extrt
+      description: "Name of Treatment"
+    - name: exmodify
+      description: "Modified Treatment Name"
+    - name: exdecod
+      description: "Standardized Treatment Name"
+    - name: exmood
+      description: "Mood"
+    - name: excat
+      description: "Category of Treatment"
+    - name: exscat
+      description: "Subcategory of Treatment"
+    - name: exindc
+      description: "Indication"
+    - name: exdose
+      description: "Dose"
+    - name: exdosu
+      description: "Dose Units"
+    - name: exdosfrm
+      description: "Dose Form"
+    - name: exdosfrq
+      description: "Dosing Frequency per Interval"
+    - name: exdostot
+      description: "Total Daily Dose"
+    - name: exdosrgm
+      description: "Intended Dose Regimen"
+    - name: exroute
+      description: "Route of Administration"
+    - name: expstrg
+      description: "Pharmaceutical Strength"
+    - name: expstrgu
+      description: "Pharmaceutical Strength Units"
+    - name: exadj
+      description: "Reason for Dose Adjustment"
+    - name: visitnum
+      description: "Visit Number"
+    - name: visit
+      description: "Visit Name"
+    - name: epoch
+      description: "Epoch"
+    - name: exstdtc
+      description: "Start Date/Time of Treatment"
+    - name: exendtc
+      description: "End Date/Time of Treatment"
+    - name: exdy
+      description: "Study Day of Treatment"
+    - name: exstdy
+      description: "Study Day of Start of Treatment"
+    - name: exendy
+      description: "Study Day of End of Treatment"
+    - name: exdur
+      description: "Duration of Treatment"
+    - name: exevintx
+      description: "Evaluation Interval Text"
+    - name: exstrtpt
+      description: "Start Relative to Reference Time Point"
+    - name: exsttpt
+      description: "Start Reference Time Point"
+    - name: exenrtpt
+      description: "End Relative to Reference Time Point"
+    - name: exentpt
+      description: "End Reference Time Point"
+    - name: ststudmo
+    - name: enstudmo
+    - name: ststudyr
+    - name: enstudyr
+    - name: cptadmin
+    - name: doscptcp
+    - name: exdostxt
+    - name: dosunmod
+    - name: missothr
+    - name: exmladtc
+    - name: exmlady
+    - name: exmlpdtc
+    - name: exmlpdy
+    - name: mouthchk
+    - name: newdose
+    - name: rxmissed
+    - name: rxmossed
+    - name: selfadmin
+    - name: selfadmn
+    - name: wrongtx

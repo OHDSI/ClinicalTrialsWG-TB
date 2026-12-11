@@ -5,3 +5,9 @@ macros:
       - name: columns
         type: list[str]
         description: A list of column names
+  - name: study_day_to_date
+    description: Converts an SDTM study day to a calendar date relative to the `study_reference_date` var (study day 1). SDTM has no study day 0, so positive days are offset by one and negative days are not.
+    arguments:
+      - name: study_day
+        type: string
+        description: SQL expression for the study day
